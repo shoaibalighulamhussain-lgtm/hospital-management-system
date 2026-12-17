@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointments | Aurelia Medical Centre</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<main>
+
+    <section class="page-hero">
+        <span class="eyebrow">APPOINTMENT REQUEST</span>
+        <h1>Make time for <em>your health.</em></h1>
+        <p>
+            Complete the form to save a sample appointment request
+            in this browser.
+        </p>
+    </section>
+
+    <section class="section form-section">
+
+        <form id="appointment-form" class="form-card">
+
+            <div class="form-grid">
+
+                <label>
+                    Patient Full Name
+                    <input type="text" name="name"
+                    placeholder="Enter full name" required>
+                </label>
+
+                <label>
+                    Phone Number
+                    <input type="tel" name="phone"
+                    placeholder="03XX-XXXXXXX" required>
+                </label>
+
+                <label>
+                    Email Address
+                    <input type="email" name="email"
+                    placeholder="name@example.com">
+                </label>
+
+                <label>
+                    Department
+                    <select name="department" required>
+                        <option value="">Select Department</option>
+                        <option>Cardiology</option>
+                        <option>General Medicine</option>
+                        <option>Pediatrics</option>
+                        <option>Orthopedics</option>
+                    </select>
+                </label>
+
+                <label>
+                    Preferred Doctor
+                    <select name="doctor">
+                        <option>Any available doctor</option>
+                        <option>Dr. Sara Ahmed</option>
+                        <option>Dr. Usman Khan</option>
+                        <option>Dr. Fatima Hussain</option>
+                        <option>Dr. Ahmed Raza</option>
+                    </select>
+                </label>
+
+                <label>
+                    Preferred Date
+                    <input type="date" name="date" required>
+                </label>
+
+                <label class="full">
+                    Reason for Visit
+                    <textarea name="reason" rows="4"
+                    placeholder="Briefly describe the reason for your visit"></textarea>
+                </label>
+
+            </div>
+
+            <button class="btn" type="submit">
+                Submit Appointment Request
+            </button>
+
+            <p id="appointment-message" class="form-message"
+            aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
