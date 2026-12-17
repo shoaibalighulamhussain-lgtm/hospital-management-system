@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback | Aurelia Medical Centre</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<main>
+
+    <section class="page-hero">
+        <span class="eyebrow">GET IN TOUCH</span>
+        <h1>Your feedback <em>matters.</em></h1>
+        <p>
+            Share your thoughts about the website experience
+            or browse common questions.
+        </p>
+    </section>
+
+    <section class="section split">
+
+        <form id="feedback-form" class="form-card">
+
+            <h2>Send Feedback</h2>
+
+            <label>
+                Your Name
+                <input type="text" name="name" required>
+            </label>
+
+            <label>
+                Email Address
+                <input type="email" name="email">
+            </label>
+
+            <label>
+                Rating
+                <select name="rating">
+                    <option>Excellent</option>
+                    <option>Good</option>
+                    <option>Average</option>
+                    <option>Needs Improvement</option>
+                </select>
+            </label>
+
+            <label>
+                Your Message
+                <textarea name="message" rows="5" required></textarea>
+            </label>
+
+            <button class="btn" type="submit">
+                Submit Feedback
+            </button>
+
+            <p id="feedback-message" class="form-message"
+            aria-live="polite"></p>
+
+        </form>
+
+        <div>
+
+            <span class="eyebrow">
+                FREQUENTLY ASKED QUESTIONS
+            </span>
+
+            <h2>Helpful Answers.</h2>
+
+            <details>
+                <summary>How can I request an appointment?</summary>
+                <p>
+                    Open the Appointments page, complete the form
+                    and submit your request.
+                </p>
+            </details>
+
+            <details>
+                <summary>Can I view doctors by specialty?</summary>
+                <p>
+                    Yes. Visit the Doctors page to see sample
+                    profiles and departments.
+                </p>
+            </details>
+
+            <details>
+                <summary>Are the costs final hospital charges?</summary>
+                <p>
+                    No. The estimator uses fictional sample values
+                    for demonstration only.
+                </p>
+            </details>
+
+            <details>
+                <summary>Where is my information saved?</summary>
+                <p>
+                    This front-end project saves demonstration
+                    records in your browser's Local Storage.
+                </p>
+            </details>
+
+        </div>
+
+    </section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
