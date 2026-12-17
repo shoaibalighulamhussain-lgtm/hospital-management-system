@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration | Aurelia Medical Centre</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<main>
+
+    <section class="page-hero">
+        <span class="eyebrow">PATIENT REGISTRATION</span>
+        <h1>Your details, <em>organized.</em></h1>
+        <p>
+            Create a sample patient profile for this website demonstration.
+        </p>
+    </section>
+
+    <section class="section form-section">
+
+        <form id="registration-form" class="form-card">
+
+            <div class="form-grid">
+
+                <label>
+                    Full Name
+                    <input type="text" name="name" required>
+                </label>
+
+                <label>
+                    Date of Birth
+                    <input type="date" name="dob" required>
+                </label>
+
+                <label>
+                    Gender
+                    <select name="gender" required>
+                        <option value="">Select Gender</option>
+                        <option>Female</option>
+                        <option>Male</option>
+                        <option>Prefer not to say</option>
+                    </select>
+                </label>
+
+                <label>
+                    Phone Number
+                    <input type="tel" name="phone" required>
+                </label>
+
+                <label>
+                    Email Address
+                    <input type="email" name="email">
+                </label>
+
+                <label>
+                    City
+                    <input type="text" name="city"
+                    placeholder="e.g. Karachi">
+                </label>
+
+                <label class="full">
+                    Address
+                    <textarea name="address" rows="3"></textarea>
+                </label>
+
+            </div>
+
+            <button class="btn" type="submit">
+                Register Patient
+            </button>
+
+            <p id="registration-message" class="form-message"
+            aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
